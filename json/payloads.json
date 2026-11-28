@@ -1226,11 +1226,11 @@
     {
       "name": "ps5upload (ps5upload-7.1.15.elf)",
       "filename": "ps5upload-7.1.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.46/ps5upload-12.6.46.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.1/ps5upload-13.0.1.elf",
       "source": "https://github.com/phantomptr/ps5upload",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.46/ps5upload-12.6.46.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.1/ps5upload-13.0.1.elf",
       "description": "从电脑、手机或浏览器向已破解 PS5 发送游戏、应用和自制程序，并远程管理主机。",
-      "version": "v12.6.46",
+      "version": "v13.0.1",
       "category": "ps5_server",
       "last_update": "2026-11-28"
     },
@@ -1501,13 +1501,13 @@
     {
       "name": "PS5Library (ps5library-agent.elf)",
       "filename": "ps5library-agent.elf",
-      "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.92/ps5library-agent.elf",
+      "url": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.109/ps5library-agent.elf",
       "source": "https://github.com/rdiol12/PS5Library",
-      "source_direct": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.92/ps5library-agent.elf",
+      "source_direct": "https://github.com/rdiol12/PS5Library/releases/download/v0.2.109/ps5library-agent.elf",
       "description": "PS5 原生应用商店前端，提供源码和自动构建的 ELF 文件。",
-      "version": "v0.2.92",
+      "version": "v0.2.109",
       "category": "ps5_freeshop",
-      "last_update": "2026-11-27"
+      "last_update": "2026-11-28"
     },
     {
       "name": "RommPS (romm-sync-ps4.elf)",
@@ -1743,11 +1743,11 @@
     {
       "name": "ps5-cooling-system-center-pro (PS5_Cooling_System_Center_v1.73.1.elf)",
       "filename": "PS5_Cooling_System_Center_v1.73.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.98.0/PS5_Cooling_System_Center_v1.98.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.99.0/PS5_Cooling_System_Center_v1.99.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.98.0/PS5_Cooling_System_Center_v1.98.0.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v1.99.0/PS5_Cooling_System_Center_v1.99.0.elf",
       "description": "面向已破解 PS5 的风扇控制、温度监控与系统管理载荷，提供网页界面，支持德语、英语、意大利语、西班牙语、法语和俄语。",
-      "version": "v1.98.0",
+      "version": "v1.99.0",
       "category": "ps5_fan",
       "last_update": "2026-11-28"
     },
