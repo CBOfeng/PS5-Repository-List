@@ -1028,13 +1028,13 @@
     {
       "name": "genplusgxPS5 (GenesisPlusGXPS5-v1.7.elf)",
       "filename": "GenesisPlusGXPS5-v1.7.elf",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.1/GenesisPlusGXPS5-v2.2.1.elf",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2.elf",
       "source": "https://github.com/MisterTemaki/genplusgxPS5",
-      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.1/GenesisPlusGXPS5-v2.2.1.elf",
+      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2.elf",
       "description": "Genesis Plus GX 模拟器的 PS5 移植版。",
-      "version": "v2.2.1",
+      "version": "v2.2.2",
       "category": "ps5_emulator",
-      "last_update": "2026-10-24"
+      "last_update": "2026-11-29"
     },
     {
       "name": "snes9xPS5 (Snes9xPS5-v2.8.elf)",
@@ -1490,13 +1490,13 @@
     {
       "name": "ps5-dump-forge (ps5-dump-forge-0.3.1-ps5.elf)",
       "filename": "ps5-dump-forge-0.3.1-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
       "description": "处理 PS5 游戏转储的跨平台工具箱，也可以直接在 PS5 上运行。",
-      "version": "v0.6.0",
+      "version": "v0.6.1",
       "category": "ps5_game_dump",
-      "last_update": "2026-11-26"
+      "last_update": "2026-11-29"
     },
     {
       "name": "PS5Library (ps5library-agent.elf)",
@@ -1798,35 +1798,35 @@
     {
       "name": "PS5SX2 (PS5SX2Installer.elf)",
       "filename": "PS5SX2Installer.elf",
-      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-345/PS5SX2Installer.elf",
+      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2Installer.elf",
       "source": "https://github.com/Swordpdf/PS5SX2",
-      "source_direct": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-345/PS5SX2Installer.elf",
+      "source_direct": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2Installer.elf",
       "description": "PCSX2（PlayStation 2 模拟器）的 PS5 移植版。",
-      "version": "vk-285-345",
+      "version": "vk-285-355",
       "category": "ps5_emulator",
-      "last_update": "2026-11-24"
+      "last_update": "2026-11-29"
     },
     {
       "name": "PS5SX2 (PS5SXHelper-no-data-mount.elf)",
       "filename": "PS5SXHelper-no-data-mount.elf",
-      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-345/PS5SXHelper-no-data-mount.elf",
+      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper-no-data-mount.elf",
       "source": "https://github.com/Swordpdf/PS5SX2",
-      "source_direct": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-345/PS5SXHelper-no-data-mount.elf",
+      "source_direct": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper-no-data-mount.elf",
       "description": "PCSX2（PlayStation 2 模拟器）的 PS5 移植版。",
-      "version": "vk-285-345",
+      "version": "vk-285-355",
       "category": "ps5_emulator",
-      "last_update": "2026-11-24"
+      "last_update": "2026-11-29"
     },
     {
       "name": "PS5SX2 (PS5SXHelper.elf)",
       "filename": "PS5SXHelper.elf",
-      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-345/PS5SXHelper.elf",
+      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper.elf",
       "source": "https://github.com/Swordpdf/PS5SX2",
-      "source_direct": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-345/PS5SXHelper.elf",
+      "source_direct": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper.elf",
       "description": "PCSX2（PlayStation 2 模拟器）的 PS5 移植版。",
-      "version": "vk-285-345",
+      "version": "vk-285-355",
       "category": "ps5_emulator",
-      "last_update": "2026-11-24"
+      "last_update": "2026-11-29"
     },
     {
       "name": "omega-dashboard (omega-installer.elf)",
