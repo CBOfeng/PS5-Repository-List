@@ -49,13 +49,13 @@
     {
       "name": "onionHEN (OnionHEN.elf)",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-07/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-07/OnionHEN.elf",
       "description": "适用于已破解 PS5 的另一款 HEN 启用工具。",
-      "version": "nightly-2026-12-05",
+      "version": "nightly-2026-12-07",
       "category": "ps5_hen_loader",
-      "last_update": "2026-12-04"
+      "last_update": "2026-12-06"
     },
     {
       "name": "airpsx (airpsx.elf)",
@@ -1028,13 +1028,13 @@
     {
       "name": "genplusgxPS5 (GenesisPlusGXPS5-v1.7.elf)",
       "filename": "GenesisPlusGXPS5-v1.7.elf",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2.elf",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0.elf",
       "source": "https://github.com/MisterTemaki/genplusgxPS5",
-      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2.elf",
+      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0.elf",
       "description": "Genesis Plus GX 模拟器的 PS5 移植版。",
-      "version": "v2.2.2",
+      "version": "v2.4.0",
       "category": "ps5_emulator",
-      "last_update": "2026-11-29"
+      "last_update": "2026-12-06"
     },
     {
       "name": "snes9xPS5 (Snes9xPS5-v2.8.elf)",
@@ -1226,13 +1226,13 @@
     {
       "name": "ps5upload (ps5upload-7.1.15.elf)",
       "filename": "ps5upload-7.1.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/ps5upload-13.1.11.elf",
       "source": "https://github.com/phantomptr/ps5upload",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/ps5upload-13.1.11.elf",
       "description": "从电脑、手机或浏览器向已破解 PS5 发送游戏、应用和自制程序，并远程管理主机。",
-      "version": "v13.1.10",
+      "version": "v13.1.11",
       "category": "ps5_server",
-      "last_update": "2026-12-06"
+      "last_update": "2026-12-07"
     },
     {
       "name": "pLinux5-NG (pLinux5-NG-offsets.elf)",
