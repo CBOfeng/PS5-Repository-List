@@ -753,24 +753,24 @@
     {
       "name": "ps5-unified-autoloader (ps5-unified-autoloader-v0.1.6-e7093cd.elf)",
       "filename": "ps5-unified-autoloader-v0.1.6-e7093cd.elf",
-      "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.7-abc3b82/ps5-unified-autoloader-v0.1.7-abc3b82.elf",
+      "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.8-eb06156/ps5-unified-autoloader-v0.1.8-eb06156.elf",
       "source": "https://github.com/itsPLK/ps5-unified-autoloader",
-      "source_direct": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.7-abc3b82/ps5-unified-autoloader-v0.1.7-abc3b82.elf",
+      "source_direct": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.8-eb06156/ps5-unified-autoloader-v0.1.8-eb06156.elf",
       "description": "暂无中文说明",
-      "version": "v0.1.7-abc3b82",
+      "version": "v0.1.8-eb06156",
       "category": "ps5_hen_loader",
-      "last_update": "2026-10-29"
+      "last_update": "2026-12-07"
     },
     {
       "name": "ps5-webkit-autoloader (webkit-autoloader-installer_v0.6.1.elf)",
       "filename": "webkit-autoloader-installer_v0.6.1.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
       "source": "https://github.com/itsPLK/ps5-webkit-autoloader",
-      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
+      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
       "description": "适用于已破解 PS5 的自动化 Payload 加载器。",
-      "version": "v0.8.4",
+      "version": "v0.9.0",
       "category": "ps5-webkit-autoloader",
-      "last_update": "2026-11-23"
+      "last_update": "2026-12-07"
     },
     {
       "name": "PS5-File-Explorer (file-explorer-core.elf)",
@@ -874,13 +874,13 @@
     {
       "name": "HLDRIVE (HLDRIVE.1.1.0.elf)",
       "filename": "HLDRIVE.1.1.0.elf",
-      "url": "https://github.com/louro2023/HLDRIVE/releases/download/v1.1.3-rc.1/HLDRIVE.1.1.3-rc.1.elf",
+      "url": "https://github.com/louro2023/HLDRIVE/releases/download/v2.0.0/HLDRIVE.2.0.0.elf",
       "source": "https://github.com/louro2023/HLDRIVE",
-      "source_direct": "https://github.com/louro2023/HLDRIVE/releases/download/v1.1.3-rc.1/HLDRIVE.1.1.3-rc.1.elf",
+      "source_direct": "https://github.com/louro2023/HLDRIVE/releases/download/v2.0.0/HLDRIVE.2.0.0.elf",
       "description": "实验性 PS5 自制文件管理工具，支持公开 Google Drive 文件、下载到主机和网页界面。",
-      "version": "v1.1.3-rc.1",
+      "version": "v2.0.0",
       "category": "ps5_freeshop",
-      "last_update": "2026-10-28"
+      "last_update": "2026-12-07"
     },
     {
       "name": "PS5-Power-Payloads-Project (notify_test.elf)",
@@ -1226,11 +1226,11 @@
     {
       "name": "ps5upload (ps5upload-7.1.15.elf)",
       "filename": "ps5upload-7.1.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
       "source": "https://github.com/phantomptr/ps5upload",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
       "description": "从电脑、手机或浏览器向已破解 PS5 发送游戏、应用和自制程序，并远程管理主机。",
-      "version": "v13.1.12",
+      "version": "v13.1.14",
       "category": "ps5_server",
       "last_update": "2026-12-07"
     },
