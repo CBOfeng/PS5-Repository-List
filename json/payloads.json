@@ -676,13 +676,13 @@
     {
       "name": "BFpilot (bfpilot.elf)",
       "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.9/bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.1/bfpilot.elf",
       "source": "https://github.com/ItsBlurf/BFpilot",
-      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.9/bfpilot.elf",
+      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0-beta.1/bfpilot.elf",
       "description": "基于浏览器的轻量级 PS5 文件管理器。",
-      "version": "v0.4.9",
+      "version": "v0.5.0-beta.1",
       "category": "ps5_file_explorer",
-      "last_update": "2026-10-24"
+      "last_update": "2026-12-16"
     },
     {
       "name": "BFplayer (bfplayer-standalone.elf)",
@@ -1369,35 +1369,35 @@
     {
       "name": "ftpsrv (ftpsrv-ps4.elf)",
       "filename": "ftpsrv-ps4.elf",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps4.elf",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps4.elf",
       "source": "https://github.com/ps5-payload-dev/ftpsrv",
-      "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps4.elf",
+      "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps4.elf",
       "description": "适用于已破解 PS4 和 PS5 的 FTP 服务器。",
-      "version": "v0.22",
+      "version": "v0.23",
       "category": "ps5_server",
-      "last_update": "2026-11-08"
+      "last_update": "2026-12-16"
     },
     {
       "name": "ftpsrv (ftpsrv-ps5-install.elf)",
       "filename": "ftpsrv-ps5-install.elf",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5-install.elf",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5-install.elf",
       "source": "https://github.com/ps5-payload-dev/ftpsrv",
-      "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5-install.elf",
+      "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5-install.elf",
       "description": "适用于已破解 PS4 和 PS5 的 FTP 服务器。",
-      "version": "v0.22",
+      "version": "v0.23",
       "category": "ps5_server",
-      "last_update": "2026-11-08"
+      "last_update": "2026-12-16"
     },
     {
       "name": "ftpsrv (ftpsrv-ps5.elf)",
       "filename": "ftpsrv-ps5.elf",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
       "source": "https://github.com/ps5-payload-dev/ftpsrv",
-      "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+      "source_direct": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
       "description": "适用于已破解 PS4 和 PS5 的 FTP 服务器。",
-      "version": "v0.22",
+      "version": "v0.23",
       "category": "ps5_server",
-      "last_update": "2026-11-08"
+      "last_update": "2026-12-16"
     },
     {
       "name": "gdbsrv (gdbsrv-ps4.elf)",
