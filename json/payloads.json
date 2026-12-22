@@ -225,24 +225,24 @@
     {
       "name": "ftpsrv (ftpsrv-ps4.elf)",
       "filename": "ftpsrv-ps4.elf",
-      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps4.elf",
+      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps4.elf",
       "source": "https://github.com/drakmor/ftpsrv",
-      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps4.elf",
+      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps4.elf",
       "description": "适用于已破解 PS4 和 PS5 的简易 FTP 服务器。",
-      "version": "1.16-ng-stable",
+      "version": "1.16.1-ng",
       "category": "ps5_server",
-      "last_update": "2026-09-20"
+      "last_update": "2026-12-22"
     },
     {
       "name": "ftpsrv (ftpsrv-ps5.elf)",
       "filename": "ftpsrv-ps5.elf",
-      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
+      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
       "source": "https://github.com/drakmor/ftpsrv",
-      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
+      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
       "description": "适用于已破解 PS4 和 PS5 的简易 FTP 服务器。",
-      "version": "1.16-ng-stable",
+      "version": "1.16.1-ng",
       "category": "ps5_server",
-      "last_update": "2026-09-20"
+      "last_update": "2026-12-22"
     },
     {
       "name": "kstuff-lite (kstuff.elf)",
@@ -302,13 +302,13 @@
     {
       "name": "ShadowMountPlus (shadowmountplus.elf)",
       "filename": "shadowmountplus.elf",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip",
       "source": "https://github.com/drakmor/ShadowMountPlus",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip",
       "description": "适用于已破解 PS5 的自动后台挂载 Payload，可从内部或外部存储识别、挂载和安装游戏备份，支持 UFS、exFAT、PFS 和嵌套压缩 PFS。",
-      "version": "1.7beta12",
+      "version": "1.7beta13",
       "category": "ps5_game_dump",
-      "last_update": "2026-11-08"
+      "last_update": "2026-12-22"
     },
     {
       "name": "garlic-savemgr (garlic-savemgr.elf)",
@@ -1182,24 +1182,24 @@
     {
       "name": "ps5-web-file-manager (web-file-mgr-v1.11b.elf)",
       "filename": "web-file-mgr-v1.11b.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
       "description": "提供 Web 界面的 PS5 文件管理器。",
-      "version": "v1.17",
+      "version": "v1.18",
       "category": "ps5_file_explorer",
-      "last_update": "2026-12-16"
+      "last_update": "2026-12-22"
     },
     {
       "name": "ps5-web-file-manager (wfm-7zip-helper.elf)",
       "filename": "wfm-7zip-helper.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/wfm-7zip-helper.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/wfm-7zip-helper.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/wfm-7zip-helper.elf",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/wfm-7zip-helper.elf",
       "description": "提供 Web 界面的 PS5 文件管理器。",
-      "version": "v1.17",
+      "version": "v1.18",
       "category": "ps5_file_explorer",
-      "last_update": "2026-12-16"
+      "last_update": "2026-12-22"
     },
     {
       "name": "ps5-notify-app (notify-bridge.elf)",
@@ -1490,13 +1490,13 @@
     {
       "name": "ps5-dump-forge (ps5-dump-forge-0.3.1-ps5.elf)",
       "filename": "ps5-dump-forge-0.3.1-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
       "description": "处理 PS5 游戏转储的跨平台工具箱，也可以直接在 PS5 上运行。",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "category": "ps5_game_dump",
-      "last_update": "2026-12-19"
+      "last_update": "2026-12-22"
     },
     {
       "name": "PS5Library (ps5library-agent.elf)",
