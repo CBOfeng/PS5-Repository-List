@@ -302,13 +302,13 @@
     {
       "name": "ShadowMountPlus (shadowmountplus.elf)",
       "filename": "shadowmountplus.elf",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13a/ShadowMountPlus_1.7beta13a.zip",
       "source": "https://github.com/drakmor/ShadowMountPlus",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13a/ShadowMountPlus_1.7beta13a.zip",
       "description": "适用于已破解 PS5 的自动后台挂载 Payload，可从内部或外部存储识别、挂载和安装游戏备份，支持 UFS、exFAT、PFS 和嵌套压缩 PFS。",
-      "version": "1.7beta13",
+      "version": "1.7beta13a",
       "category": "ps5_game_dump",
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "name": "garlic-savemgr (garlic-savemgr.elf)",
