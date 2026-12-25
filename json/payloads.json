@@ -181,13 +181,13 @@
     {
       "name": "blackbox (blackbox.elf)",
       "filename": "blackbox.elf",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/BlackBox-2.1.7.exfat",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/BlackBox-2.1.8.exfat",
       "source": "https://github.com/D3ATHLY/blackbox",
-      "source_direct": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.7/BlackBox-2.1.7.exfat",
+      "source_direct": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.8/BlackBox-2.1.8.exfat",
       "description": "BlackBox（BB）项目仓库。",
-      "version": "2.1.7",
+      "version": "2.1.8",
       "category": "ps5_freeshop",
-      "last_update": "2026-12-15"
+      "last_update": "2026-12-25"
     },
     {
       "name": "SwanStationPS5 (SwanStationPS5-DiscDaemon.elf)",
@@ -1875,13 +1875,13 @@
     {
       "name": "HearBridge-PS5 (HearBridge-1.3.7-beta.1.elf)",
       "filename": "HearBridge-1.3.7-beta.1.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
-      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf",
       "description": "将 PS5 游戏音频传输到任意蓝牙耳机的 Payload，适用于已破解主机。",
-      "version": "v1.5.2",
+      "version": "v1.5.3",
       "category": "ps5_audio_utility",
-      "last_update": "2026-12-24"
+      "last_update": "2026-12-25"
     },
     {
       "name": "wk-autoloader (wk-autoloader.elf)",
