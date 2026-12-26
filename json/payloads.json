@@ -698,35 +698,35 @@
     {
       "name": "PoorDS4 (PoorDS4-status.elf)",
       "filename": "PoorDS4-status.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-status.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4-status.elf",
       "source": "https://github.com/ItsBlurf/PoorDS4",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-status.elf",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4-status.elf",
       "description": "在已破解 PS5 的原生 PS5 游戏中使用无线 DualShock 4 手柄。",
-      "version": "v0.3.0",
+      "version": "v0.3.1-beta.1",
       "category": "ps5_pad_utility",
-      "last_update": "2026-12-20"
+      "last_update": "2026-12-26"
     },
     {
       "name": "PoorDS4 (PoorDS4-stop.elf)",
       "filename": "PoorDS4-stop.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-stop.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4-stop.elf",
       "source": "https://github.com/ItsBlurf/PoorDS4",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4-stop.elf",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4-stop.elf",
       "description": "在已破解 PS5 的原生 PS5 游戏中使用无线 DualShock 4 手柄。",
-      "version": "v0.3.0",
+      "version": "v0.3.1-beta.1",
       "category": "ps5_pad_utility",
-      "last_update": "2026-12-20"
+      "last_update": "2026-12-26"
     },
     {
       "name": "PoorDS4 (PoorDS4.elf)",
       "filename": "PoorDS4.elf",
-      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4.elf",
       "source": "https://github.com/ItsBlurf/PoorDS4",
-      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf",
+      "source_direct": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.1-beta.1/PoorDS4.elf",
       "description": "在已破解 PS5 的原生 PS5 游戏中使用无线 DualShock 4 手柄。",
-      "version": "v0.3.0",
+      "version": "v0.3.1-beta.1",
       "category": "ps5_pad_utility",
-      "last_update": "2026-12-20"
+      "last_update": "2026-12-26"
     },
     {
       "name": "ps5-payload-manager (pldmgr_v0.6.3.elf)",
@@ -1226,13 +1226,13 @@
     {
       "name": "ps5upload (ps5upload-7.1.15.elf)",
       "filename": "ps5upload-7.1.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/ps5upload-14.0.4.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
       "source": "https://github.com/phantomptr/ps5upload",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.4/ps5upload-14.0.4.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
       "description": "从电脑、手机或浏览器向已破解 PS5 发送游戏、应用和自制程序，并远程管理主机。",
-      "version": "v14.0.4",
+      "version": "v14.0.6",
       "category": "ps5_server",
-      "last_update": "2026-12-25"
+      "last_update": "2026-12-26"
     },
     {
       "name": "pLinux5-NG (pLinux5-NG-offsets.elf)",
@@ -1589,46 +1589,46 @@
     {
       "name": "zftpd (zftpd-ps4-v1.6.0.elf)",
       "filename": "zftpd-ps4-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.bin",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.bin",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.bin",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.bin",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "1.7.2",
+      "version": "v1.8.0",
       "category": "ps5_server",
-      "last_update": "2026-12-24"
+      "last_update": "2026-12-26"
     },
     {
       "name": "zftpd (zftpd-ps4-zhttp-v1.6.0.elf)",
       "filename": "zftpd-ps4-zhttp-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.bin",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.bin",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.bin",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.bin",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "1.7.2",
+      "version": "v1.8.0",
       "category": "ps5_server",
-      "last_update": "2026-12-24"
+      "last_update": "2026-12-26"
     },
     {
       "name": "zftpd (zftpd-ps5-v1.6.0.elf)",
       "filename": "zftpd-ps5-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.bin",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.bin",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.bin",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.bin",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "1.7.2",
+      "version": "v1.8.0",
       "category": "ps5_server",
-      "last_update": "2026-12-24"
+      "last_update": "2026-12-26"
     },
     {
       "name": "zftpd (zftpd-ps5-zhttp-v1.6.0.elf)",
       "filename": "zftpd-ps5-zhttp-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.bin",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.bin",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps4-v1.7.2.bin",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps4-v1.8.0.bin",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "1.7.2",
+      "version": "v1.8.0",
       "category": "ps5_server",
-      "last_update": "2026-12-24"
+      "last_update": "2026-12-26"
     },
     {
       "name": "ps5-new-overlay (overlay_payload.elf)",
@@ -1743,13 +1743,13 @@
     {
       "name": "ps5-cooling-system-center-pro (PS5_Cooling_System_Center_v1.73.1.elf)",
       "filename": "PS5_Cooling_System_Center_v1.73.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/PS5_Cooling_System_Center_v2.17.5.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
-      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
+      "source_direct": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/PS5_Cooling_System_Center_v2.17.5.elf",
       "description": "面向已破解 PS5 的风扇控制、温度监控与系统管理载荷，提供网页界面，支持德语、英语、意大利语、西班牙语、法语和俄语。",
-      "version": "v2.17.4",
+      "version": "v2.17.5",
       "category": "ps5_fan",
-      "last_update": "2026-12-25"
+      "last_update": "2026-12-26"
     },
     {
       "name": "kabuki-ps5 (kabuki-ps5.elf)",
