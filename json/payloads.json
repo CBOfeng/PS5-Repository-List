@@ -181,11 +181,11 @@
     {
       "name": "blackbox (blackbox.elf)",
       "filename": "blackbox.elf",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/BlackBox-2.1.9.exfat",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/BlackBox-2.2.0.exfat",
       "source": "https://github.com/D3ATHLY/blackbox",
-      "source_direct": "https://github.com/D3ATHLY/blackbox/releases/download/2.1.9/BlackBox-2.1.9.exfat",
+      "source_direct": "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/BlackBox-2.2.0.exfat",
       "description": "BlackBox（BB）项目仓库。",
-      "version": "2.1.9",
+      "version": "2.2.0",
       "category": "ps5_freeshop",
       "last_update": "2026-12-26"
     },
@@ -1127,24 +1127,24 @@
     {
       "name": "CheatRunner (CheatRunner.elf)",
       "filename": "CheatRunner.elf",
-      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
       "source": "https://github.com/notmaj0r/CheatRunner",
-      "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+      "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
       "description": "适用于 PS5 的网页金手指修改工具。",
-      "version": "v0.18.1",
+      "version": "v0.18.2",
       "category": "PS5_Cheat",
-      "last_update": "2026-11-03"
+      "last_update": "2026-12-27"
     },
     {
       "name": "ProsperoMgr (ProsperoMgr.elf)",
       "filename": "ProsperoMgr.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
       "source": "https://github.com/notmaj0r/ProsperoMgr",
-      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
       "description": "适用于 PS5 的一体化管理器。",
-      "version": "v1.2.1",
+      "version": "v1.2.2",
       "category": "ps5_hen_loader",
-      "last_update": "2026-11-15"
+      "last_update": "2026-12-27"
     },
     {
       "name": "ps5debug-NG (ps5debug-NG_v1.3.2.elf)",
@@ -1589,46 +1589,46 @@
     {
       "name": "zftpd (zftpd-ps4-v1.6.0.elf)",
       "filename": "zftpd-ps4-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps3-v1.9.0-beta.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps3-v1.9.0-beta.2.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps3-v1.9.0-beta.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps3-v1.9.0-beta.2.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta",
+      "version": "v1.9.0-beta.2",
       "category": "ps5_server",
-      "last_update": "2026-12-26"
+      "last_update": "2026-12-27"
     },
     {
       "name": "zftpd (zftpd-ps4-zhttp-v1.6.0.elf)",
       "filename": "zftpd-ps4-zhttp-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps3-v1.9.0-beta.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps3-v1.9.0-beta.2.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps3-v1.9.0-beta.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps3-v1.9.0-beta.2.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta",
+      "version": "v1.9.0-beta.2",
       "category": "ps5_server",
-      "last_update": "2026-12-26"
+      "last_update": "2026-12-27"
     },
     {
       "name": "zftpd (zftpd-ps5-v1.6.0.elf)",
       "filename": "zftpd-ps5-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps3-v1.9.0-beta.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps3-v1.9.0-beta.2.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps3-v1.9.0-beta.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps3-v1.9.0-beta.2.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta",
+      "version": "v1.9.0-beta.2",
       "category": "ps5_server",
-      "last_update": "2026-12-26"
+      "last_update": "2026-12-27"
     },
     {
       "name": "zftpd (zftpd-ps5-zhttp-v1.6.0.elf)",
       "filename": "zftpd-ps5-zhttp-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps3-v1.9.0-beta.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps3-v1.9.0-beta.2.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps3-v1.9.0-beta.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.2/zftpd-ps3-v1.9.0-beta.2.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta",
+      "version": "v1.9.0-beta.2",
       "category": "ps5_server",
-      "last_update": "2026-12-26"
+      "last_update": "2026-12-27"
     },
     {
       "name": "ps5-new-overlay (overlay_payload.elf)",
