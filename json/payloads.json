@@ -830,13 +830,13 @@
     {
       "name": "ps5-patchdl (patchdl_0.3.4.elf)",
       "filename": "patchdl_0.3.4.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
       "description": "在 PS5 上运行的 PS4/PS5 游戏官方更新下载工具，可通过浏览器检查已安装游戏的最新补丁，支持并行下载、断点续传及直接安装，提供手机、电脑、电视网页界面和主屏幕入口；适用于 1.00 至 13.60 固件。",
-      "version": "v0.3.19",
+      "version": "v0.3.20",
       "category": "ps5_game_dump",
-      "last_update": "2026-12-26"
+      "last_update": "2026-12-28"
     },
     {
       "name": "ps5-stream8 (stream8-v0.3.0-audio-1080p60-30mbps-fw1360.elf)",
@@ -1006,13 +1006,13 @@
     {
       "name": "fbneo-ps5 (FBNeoPS5-v1.9.elf)",
       "filename": "FBNeoPS5-v1.9.elf",
-      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6.elf",
+      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.7/FBNeoPS5-v2.7.elf",
       "source": "https://github.com/MisterTemaki/fbneo-ps5",
-      "source_direct": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6.elf",
+      "source_direct": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.7/FBNeoPS5-v2.7.elf",
       "description": "FinalBurn Neo 街机模拟器的 PS5 移植版。",
-      "version": "v2.6",
+      "version": "v2.7",
       "category": "ps5_emulator",
-      "last_update": "2026-12-21"
+      "last_update": "2026-12-28"
     },
     {
       "name": "fceummPS5 (NESFCEUmmPS5-v1.0.elf)",
@@ -1589,46 +1589,46 @@
     {
       "name": "zftpd (zftpd-ps4-v1.6.0.elf)",
       "filename": "zftpd-ps4-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps3-v1.9.0-beta.3.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps3-v1.9.0-beta.4.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps3-v1.9.0-beta.3.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps3-v1.9.0-beta.4.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta.3",
+      "version": "v1.9.0-beta.4",
       "category": "ps5_server",
-      "last_update": "2026-12-27"
+      "last_update": "2026-12-28"
     },
     {
       "name": "zftpd (zftpd-ps4-zhttp-v1.6.0.elf)",
       "filename": "zftpd-ps4-zhttp-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps3-v1.9.0-beta.3.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps3-v1.9.0-beta.4.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps3-v1.9.0-beta.3.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps3-v1.9.0-beta.4.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta.3",
+      "version": "v1.9.0-beta.4",
       "category": "ps5_server",
-      "last_update": "2026-12-27"
+      "last_update": "2026-12-28"
     },
     {
       "name": "zftpd (zftpd-ps5-v1.6.0.elf)",
       "filename": "zftpd-ps5-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps3-v1.9.0-beta.3.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps3-v1.9.0-beta.4.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps3-v1.9.0-beta.3.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps3-v1.9.0-beta.4.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta.3",
+      "version": "v1.9.0-beta.4",
       "category": "ps5_server",
-      "last_update": "2026-12-27"
+      "last_update": "2026-12-28"
     },
     {
       "name": "zftpd (zftpd-ps5-zhttp-v1.6.0.elf)",
       "filename": "zftpd-ps5-zhttp-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps3-v1.9.0-beta.3.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps3-v1.9.0-beta.4.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.3/zftpd-ps3-v1.9.0-beta.3.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.4/zftpd-ps3-v1.9.0-beta.4.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta.3",
+      "version": "v1.9.0-beta.4",
       "category": "ps5_server",
-      "last_update": "2026-12-27"
+      "last_update": "2026-12-28"
     },
     {
       "name": "ps5-new-overlay (overlay_payload.elf)",
