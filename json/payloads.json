@@ -313,11 +313,11 @@
     {
       "name": "garlic-savemgr (garlic-savemgr.elf)",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.11/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.11/garlic-savemgr.elf",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
       "description": "PS5 本地存档管理器。",
-      "version": "v2.0.11",
+      "version": "v2.0.12",
       "category": "ps5_saves",
       "last_update": "2026-12-28"
     },
@@ -1226,13 +1226,13 @@
     {
       "name": "ps5upload (ps5upload-7.1.15.elf)",
       "filename": "ps5upload-7.1.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/Play-for-PS4-FAKE99262-14.0.13.pkg",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/Play-for-PS4-FAKE99262-14.0.14.pkg",
       "source": "https://github.com/phantomptr/ps5upload",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/Play-for-PS4-FAKE99262-14.0.13.pkg",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/Play-for-PS4-FAKE99262-14.0.14.pkg",
       "description": "从电脑、手机或浏览器向已破解 PS5 发送游戏、应用和自制程序，并远程管理主机。",
-      "version": "v14.0.13",
+      "version": "v14.0.14",
       "category": "ps5_server",
-      "last_update": "2026-12-27"
+      "last_update": "2026-12-28"
     },
     {
       "name": "pLinux5-NG (pLinux5-NG-offsets.elf)",
@@ -1347,13 +1347,13 @@
     {
       "name": "ps5-linux-loader (ps5-linux-loader.elf)",
       "filename": "ps5-linux-loader.elf",
-      "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
+      "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
       "source": "https://github.com/ps5-linux/ps5-linux-loader",
-      "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
+      "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
       "description": "用于 PS5 Linux 启动的 Payload，通过 HV 漏洞利用加载自定义引导程序。",
-      "version": "v2.5",
+      "version": "v2.6",
       "category": "ps5_linux",
-      "last_update": "2026-09-05"
+      "last_update": "2026-12-28"
     },
     {
       "name": "elfldr (elfldr-ps5.elf)",
