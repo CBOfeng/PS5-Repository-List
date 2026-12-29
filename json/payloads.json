@@ -49,13 +49,13 @@
     {
       "name": "onionHEN (OnionHEN.elf)",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
       "description": "适用于已破解 PS5 的另一款 HEN 启用工具。",
-      "version": "v1.0.0-beta9",
+      "version": "v1.1.0",
       "category": "ps5_hen_loader",
-      "last_update": "2026-12-17"
+      "last_update": "2026-12-29"
     },
     {
       "name": "airpsx (airpsx.elf)",
@@ -93,24 +93,24 @@
     {
       "name": "ps5-theme (ps5-theme-stop.elf)",
       "filename": "ps5-theme-stop.elf",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme-stop.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme-stop.elf",
       "source": "https://github.com/Blaze414/ps5-theme",
-      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme-stop.elf",
+      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme-stop.elf",
       "description": "适用于已破解 PS5 的自定义主屏幕主题（etaHEN 插件或独立载荷），可通过只读覆盖层修改背景、图标、音效、字体和主界面音乐。",
-      "version": "v2.05",
+      "version": "v2.25",
       "category": "ps5_themes-avatars",
-      "last_update": "2026-12-17"
+      "last_update": "2026-12-29"
     },
     {
       "name": "ps5-theme (ps5-theme.elf)",
       "filename": "ps5-theme.elf",
-      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf",
+      "url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme.elf",
       "source": "https://github.com/Blaze414/ps5-theme",
-      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.05/ps5-theme.elf",
+      "source_direct": "https://github.com/Blaze414/ps5-theme/releases/download/v2.25/ps5-theme.elf",
       "description": "适用于已破解 PS5 的自定义主屏幕主题（etaHEN 插件或独立载荷），可通过只读覆盖层修改背景、图标、音效、字体和主界面音乐。",
-      "version": "v2.05",
+      "version": "v2.25",
       "category": "ps5_themes-avatars",
-      "last_update": "2026-12-17"
+      "last_update": "2026-12-29"
     },
     {
       "name": "visor-ps5 (visor.elf)",
@@ -808,13 +808,13 @@
     {
       "name": "ps5-date-time-sync (ps5-date-time-sync.elf)",
       "filename": "ps5-date-time-sync.elf",
-      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
+      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
       "source": "https://github.com/kerrdec97/ps5-date-time-sync",
-      "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
+      "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
       "description": "独立 PS5 Payload，通过公共 NTP 服务器自动恢复主机系统日期与时间。",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "ps5_utility",
-      "last_update": "2026-08-24"
+      "last_update": "2026-12-29"
     },
     {
       "name": "ProsperoPlayer (ProsperoPlayer_MediaLauncher.elf)",
@@ -1028,24 +1028,24 @@
     {
       "name": "genplusgxPS5 (GenesisPlusGXPS5-v1.7.elf)",
       "filename": "GenesisPlusGXPS5-v1.7.elf",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0.elf",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.6.0/GenesisPlusGXPS5-v2.6.0.elf",
       "source": "https://github.com/MisterTemaki/genplusgxPS5",
-      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0.elf",
+      "source_direct": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.6.0/GenesisPlusGXPS5-v2.6.0.elf",
       "description": "Genesis Plus GX 模拟器的 PS5 移植版。",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "category": "ps5_emulator",
       "last_update": "2026-12-29"
     },
     {
       "name": "snes9xPS5 (Snes9xPS5-v2.8.elf)",
       "filename": "Snes9xPS5-v2.8.elf",
-      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12.elf",
+      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.13/Snes9xPS5-v2.13.elf",
       "source": "https://github.com/MisterTemaki/snes9xPS5",
-      "source_direct": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12.elf",
+      "source_direct": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.13/Snes9xPS5-v2.13.elf",
       "description": "Snes9x 1.63 的 PS5 移植版，可运行 SNES 游戏。",
-      "version": "v2.12",
+      "version": "v2.13",
       "category": "ps5_emulator",
-      "last_update": "2026-12-05"
+      "last_update": "2026-12-29"
     },
     {
       "name": "PS-Play (PSPlay-2.1.elf)",
@@ -1589,46 +1589,46 @@
     {
       "name": "zftpd (zftpd-ps4-v1.6.0.elf)",
       "filename": "zftpd-ps4-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps3-v1.9.0-beta.5.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.6/zftpd-ps3-v1.9.0-beta.6.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps3-v1.9.0-beta.5.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.6/zftpd-ps3-v1.9.0-beta.6.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta.5",
+      "version": "v1.9.0-beta.6",
       "category": "ps5_server",
-      "last_update": "2026-12-28"
+      "last_update": "2026-12-29"
     },
     {
       "name": "zftpd (zftpd-ps4-zhttp-v1.6.0.elf)",
       "filename": "zftpd-ps4-zhttp-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps3-v1.9.0-beta.5.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.6/zftpd-ps3-v1.9.0-beta.6.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps3-v1.9.0-beta.5.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.6/zftpd-ps3-v1.9.0-beta.6.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta.5",
+      "version": "v1.9.0-beta.6",
       "category": "ps5_server",
-      "last_update": "2026-12-28"
+      "last_update": "2026-12-29"
     },
     {
       "name": "zftpd (zftpd-ps5-v1.6.0.elf)",
       "filename": "zftpd-ps5-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps3-v1.9.0-beta.5.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.6/zftpd-ps3-v1.9.0-beta.6.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps3-v1.9.0-beta.5.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.6/zftpd-ps3-v1.9.0-beta.6.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta.5",
+      "version": "v1.9.0-beta.6",
       "category": "ps5_server",
-      "last_update": "2026-12-28"
+      "last_update": "2026-12-29"
     },
     {
       "name": "zftpd (zftpd-ps5-zhttp-v1.6.0.elf)",
       "filename": "zftpd-ps5-zhttp-v1.6.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps3-v1.9.0-beta.5.pkg",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.6/zftpd-ps3-v1.9.0-beta.6.pkg",
       "source": "https://github.com/seregonwar/zftpd",
-      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.5/zftpd-ps3-v1.9.0-beta.5.pkg",
+      "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta.6/zftpd-ps3-v1.9.0-beta.6.pkg",
       "description": "兼容 POSIX 系统的零拷贝 FTP/HTTP 后台服务器。",
-      "version": "v1.9.0-beta.5",
+      "version": "v1.9.0-beta.6",
       "category": "ps5_server",
-      "last_update": "2026-12-28"
+      "last_update": "2026-12-29"
     },
     {
       "name": "ps5-new-overlay (overlay_payload.elf)",
