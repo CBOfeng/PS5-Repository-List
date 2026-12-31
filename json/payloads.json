@@ -181,13 +181,13 @@
     {
       "name": "blackbox (blackbox.elf)",
       "filename": "blackbox.elf",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/BlackBox-2.2.0.exfat",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/BlackBox-2.3.0.exfat",
       "source": "https://github.com/D3ATHLY/blackbox",
-      "source_direct": "https://github.com/D3ATHLY/blackbox/releases/download/2.2.0/BlackBox-2.2.0.exfat",
+      "source_direct": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/BlackBox-2.3.0.exfat",
       "description": "BlackBox（BB）项目仓库。",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "category": "ps5_freeshop",
-      "last_update": "2026-12-26"
+      "last_update": "2026-12-30"
     },
     {
       "name": "SwanStationPS5 (SwanStationPS5-DiscDaemon.elf)",
@@ -313,11 +313,11 @@
     {
       "name": "garlic-savemgr (garlic-savemgr.elf)",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.15/garlic-savemgr.elf",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf",
       "description": "PS5 本地存档管理器。",
-      "version": "v2.0.15",
+      "version": "v2.0.16",
       "category": "ps5_saves",
       "last_update": "2026-12-30"
     },
@@ -1215,13 +1215,13 @@
     {
       "name": "pegasus-dl (pegasus_dl.elf)",
       "filename": "pegasus_dl.elf",
-      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12-beta1/native-release.json",
+      "url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12-beta2/native-release.json",
       "source": "https://github.com/pegasus-ps5/pegasus-dl",
-      "source_direct": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12-beta1/native-release.json",
+      "source_direct": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12-beta2/native-release.json",
       "description": "直接在 PS5 上下载 PKG 安装包。",
-      "version": "native-v2.0.12-beta1",
+      "version": "native-v2.0.12-beta2",
       "category": "ps5_freeshop",
-      "last_update": "2026-12-29"
+      "last_update": "2026-12-30"
     },
     {
       "name": "ps5upload (ps5upload-7.1.15.elf)",
