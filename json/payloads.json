@@ -181,13 +181,13 @@
     {
       "name": "blackbox (blackbox.elf)",
       "filename": "blackbox.elf",
-      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/BlackBox-2.3.0.exfat",
+      "url": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.1/BlackBox-2.3.1.exfat",
       "source": "https://github.com/D3ATHLY/blackbox",
-      "source_direct": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.0/BlackBox-2.3.0.exfat",
+      "source_direct": "https://github.com/D3ATHLY/blackbox/releases/download/2.3.1/BlackBox-2.3.1.exfat",
       "description": "BlackBox（BB）项目仓库。",
-      "version": "2.3.0",
+      "version": "2.3.1",
       "category": "ps5_freeshop",
-      "last_update": "2026-12-30"
+      "last_update": "2027-01-01"
     },
     {
       "name": "SwanStationPS5 (SwanStationPS5-DiscDaemon.elf)",
@@ -863,13 +863,13 @@
     {
       "name": "pkg-sender (pkg-receiver.elf)",
       "filename": "pkg-receiver.elf",
-      "url": "https://github.com/Loopayeh/pkg-sender/releases/download/v1.3.6/PkgSender-1.3.6-linux-amd64.deb",
+      "url": "https://github.com/Loopayeh/pkg-sender/releases/download/v1.3.7/PkgSender-1.3.7-linux-amd64.deb",
       "source": "https://github.com/Loopayeh/pkg-sender",
-      "source_direct": "https://github.com/Loopayeh/pkg-sender/releases/download/v1.3.6/PkgSender-1.3.6-linux-amd64.deb",
+      "source_direct": "https://github.com/Loopayeh/pkg-sender/releases/download/v1.3.7/PkgSender-1.3.7-linux-amd64.deb",
       "description": "通过局域网向 PS4/PS5 安装 PKG：从电脑选择游戏，自动搜索主机并排队安装，无需 USB 或手动输入 IP。",
-      "version": "v1.3.6",
+      "version": "v1.3.7",
       "category": "ps5_pkg_tool",
-      "last_update": "2026-12-30"
+      "last_update": "2027-01-01"
     },
     {
       "name": "HLDRIVE (HLDRIVE.1.1.0.elf)",
@@ -1226,11 +1226,11 @@
     {
       "name": "ps5upload (ps5upload-7.1.15.elf)",
       "filename": "ps5upload-7.1.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/Play-for-PS4-FAKE99262-14.0.23.pkg",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/Play-for-PS4-FAKE99262-14.0.25.pkg",
       "source": "https://github.com/phantomptr/ps5upload",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/Play-for-PS4-FAKE99262-14.0.23.pkg",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/Play-for-PS4-FAKE99262-14.0.25.pkg",
       "description": "从电脑、手机或浏览器向已破解 PS5 发送游戏、应用和自制程序，并远程管理主机。",
-      "version": "v14.0.23",
+      "version": "v14.0.25",
       "category": "ps5_server",
       "last_update": "2027-01-01"
     },
@@ -1490,13 +1490,13 @@
     {
       "name": "ps5-dump-forge (ps5-dump-forge-0.3.1-ps5.elf)",
       "filename": "ps5-dump-forge-0.3.1-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.4/ps5-dump-forge-0.7.4-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
-      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
+      "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.4/ps5-dump-forge-0.7.4-ps5.elf",
       "description": "处理 PS5 游戏转储的跨平台工具箱，也可以直接在 PS5 上运行。",
-      "version": "v0.7.3",
+      "version": "v0.7.4",
       "category": "ps5_game_dump",
-      "last_update": "2026-12-27"
+      "last_update": "2027-01-01"
     },
     {
       "name": "PS5Library (ps5library-agent.elf)",
