@@ -313,11 +313,11 @@
     {
       "name": "garlic-savemgr (garlic-savemgr.elf)",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.21/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.23/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
-      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.21/garlic-savemgr.elf",
+      "source_direct": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.23/garlic-savemgr.elf",
       "description": "PS5 本地存档管理器。",
-      "version": "v2.0.21",
+      "version": "v2.0.23",
       "category": "ps5_saves",
       "last_update": "2027-01-01"
     },
@@ -1226,11 +1226,11 @@
     {
       "name": "ps5upload (ps5upload-7.1.15.elf)",
       "filename": "ps5upload-7.1.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/Play-for-PS4-FAKE99262-14.0.25.pkg",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/Play-for-PS4-FAKE99262-14.0.26.pkg",
       "source": "https://github.com/phantomptr/ps5upload",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/Play-for-PS4-FAKE99262-14.0.25.pkg",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/Play-for-PS4-FAKE99262-14.0.26.pkg",
       "description": "从电脑、手机或浏览器向已破解 PS5 发送游戏、应用和自制程序，并远程管理主机。",
-      "version": "v14.0.25",
+      "version": "v14.0.26",
       "category": "ps5_server",
       "last_update": "2027-01-01"
     },
