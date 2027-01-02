@@ -368,13 +368,13 @@
     {
       "name": "ps5-app-dumper (ps5-app-dumper_v2.10.elf)",
       "filename": "ps5-app-dumper_v2.10.elf",
-      "url": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf",
+      "url": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10.8/ps5-app-dumper_v2.10.8.elf",
       "source": "https://github.com/EchoStretch/ps5-app-dumper",
-      "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf",
+      "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10.8/ps5-app-dumper_v2.10.8.elf",
       "description": "暂无中文说明",
-      "version": "v2.10",
+      "version": "v2.10.8",
       "category": "ps5_game_dump",
-      "last_update": "2026-10-03"
+      "last_update": "2027-01-02"
     },
     {
       "name": "ps5-60FPS (fps60.elf)",
@@ -830,11 +830,11 @@
     {
       "name": "ps5-patchdl (patchdl_0.3.4.elf)",
       "filename": "patchdl_0.3.4.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.23-test1/patchdl_0.3.23-test1.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.23-test2/patchdl_0.3.23-test2.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.23-test1/patchdl_0.3.23-test1.elf",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.23-test2/patchdl_0.3.23-test2.elf",
       "description": "在 PS5 上运行的 PS4/PS5 游戏官方更新下载工具，可通过浏览器检查已安装游戏的最新补丁，支持并行下载、断点续传及直接安装，提供手机、电脑、电视网页界面和主屏幕入口；适用于 1.00 至 13.60 固件。",
-      "version": "v0.3.23-test1",
+      "version": "v0.3.23-test2",
       "category": "ps5_game_dump",
       "last_update": "2027-01-02"
     },
